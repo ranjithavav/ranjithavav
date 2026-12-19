@@ -56,26 +56,38 @@ const ranjith = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔊 <a href="https://github.com/ranjithavav/AlexaAudio">AlexaAudio</a></h4>
-      <p>Convert YouTube video to Alexa‑ready audio format.</p>
-      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <h4>🐘 <a href="https://github.com/ranjithavav/Ellu">Ellu</a></h4>
+      <p>An animated baby elephant you can play with in the browser. Touch it and it answers with sounds, faces and movements.<br/>▶️ Play: <a href="https://ranjithavav.github.io/Ellu/">2D</a> · <a href="https://ranjithavav.github.io/Ellu/3d/">3D</a></p>
+      <img src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
     </td>
     <td width="50%" valign="top">
-      <h4>✨ <a href="https://github.com/ranjithavav/apl-transitions">apl-transitions</a></h4>
-      <p>A collection of transitions for APL components, built with <code>AnimateItem</code>.</p>
-      <img src="https://img.shields.io/badge/-APL-00CAFF?style=flat-square&logo=amazonalexa&logoColor=white" />
+      <h4>🗣️ <a href="https://github.com/ranjithavav/dhana-malayalam-assistant">Dhana</a></h4>
+      <p>Offline Malayalam voice assistant in the browser: “Hey Dhana” wake word, Malayalam and Manglish speech, skills, music and panchangam.</p>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>🖥️ <a href="https://github.com/ranjithavav/ShellDeck">ShellDeck</a></h4>
+      <p>Portable SSH, SFTP and SCP client for Windows, with tabs, an encrypted vault, scripts and a command palette.<br/>⬇️ <a href="https://github.com/ranjithavav/ShellDeck/releases/latest">Latest release</a></p>
+      <img src="https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+    </td>
+    <td width="50%" valign="top">
       <h4>📸 <a href="https://github.com/ranjithavav/photo-studio">photo-studio</a></h4>
       <p>Auto photo enhancer: colour fix, DSLR bokeh, background remover, stylish text.</p>
-      <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🔐 <a href="https://github.com/ranjithavav/awx_aws-secrets-manager-credential_plugin">AWX AWS Secrets Manager plugin</a></h4>
       <p>Pull credentials from AWS Secrets Manager straight into Ansible AWX.</p>
-      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔊 <a href="https://github.com/ranjithavav/AlexaAudio">AlexaAudio</a></h4>
+      <p>Convert YouTube video to Alexa‑ready audio format.</p>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
     </td>
   </tr>
 </table>
