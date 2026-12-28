@@ -27,6 +27,7 @@ const ranjith = {
 - 🎙️ I build **voice apps in Malayalam**, from an offline assistant to Alexa skills
 - 🖥️ I write **desktop tools**, such as an SSH and file transfer client for Windows
 - ☁️ I have also written **AWS credential plugins** for Ansible AWX
+- 💼 By trade, I'm a cloud engineer.
 
 ### 🎮 Play in your browser
 
